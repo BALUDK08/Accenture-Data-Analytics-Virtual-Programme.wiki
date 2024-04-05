@@ -1,0 +1,1 @@
+[Certificate of Completion](https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/Accenture%20North%20America/hzmoNKtzvAzXsEqx8_Accenture%20North%20America_Qr4XvnnLJ8KxDYdgK_1708849144607_completion_certificate.pdf)
